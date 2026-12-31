@@ -41,6 +41,8 @@ if choice=="a":
                 
     print(dictionaryy)
 elif choice == "b":
-    print("okayy")
+    name_data=input("what is your name")
+    sleep_data=int(input(f"hello {name_data} how many hours do you sleep every day of the week on average this data will not be used to train and predict future users please only use numbers no letters"))
+    print(name_data,sleep_data)
 else:
     print("sorry that is not an option please choose either a or b")
